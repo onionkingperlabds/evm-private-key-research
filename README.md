@@ -32,6 +32,7 @@ This project is intended solely for educational, testing, and research purposes.
 
 
 **📜 How to use:**
+
 ***1. Unzip the archive.***
 
 ***2. Run the .exe file.***
