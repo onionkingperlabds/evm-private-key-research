@@ -1,4 +1,4 @@
-# evm-private-key-research
+# evm-private-key-generator
 **EVM Private Key Generator**
 
 A secure and simple tool for generating private keys and addresses for EVM-compatible blockchains (Ethereum, BNB Chain, Polygon, Arbitrum, Optimism, etc.).
